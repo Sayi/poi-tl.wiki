@@ -11,3 +11,28 @@
 ### Not Feature
 * 暂时不支持文本框
 
+### Change log
+
+v1.0.0 2017-07-04
+1. 以插件的思想进行了重新设计
+2. **高度扩展性：语法即插件，像新增插件一样新增语法**
+3. 新增工具类BytePictureUtils，便于操作图片的byte[]数据
+4. 新增Annotation @Name
+5. NiceXWPFDocument新增插入段落insertNewParagraph方法
+6. 新增代码生成工具类CodeGenUtils 
+
+V0.0.5 2017-06-30
+1. bugfix: 解决0.0.4版本解析模板时CTSignedTwips类加载不到的问题  
+2. new feature: 新增列表语法*，支持对有序列表和无序列表的插入 
+
+V0.0.4 2017-06-8
+1. 增加新的api:XWPFTemplate.compile  
+2. 渲染数据除了支持Map以外，还支持JavaBean渲染 
+3. 升级poi组件至最新版本3.16
+
+V0.0.3  2015-04-23
+1. 新增表单语法#  
+2. 支持表单插入  
+2. 渲染器支持对table动态处理DynamicTableRenderPolicy  
+3. 支持单元格的合并  
+4. 丰富文本样式
