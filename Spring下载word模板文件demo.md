@@ -35,29 +35,24 @@
 				}
 			};
 
-                    //模板引擎
+			//模板引擎
 			XWPFTemplate template = XWPFTemplate.compile(resource.getFile()).render(datas);
 	
 			//设置Content Type
 	                String contentType="application/octet-stream";  
 			response.setContentType(contentType);  
 			  
-			  
 			//设置response的头信息  
 			response.setHeader("Content-disposition","attachment;filename=\""+"XXX.docx"+"\"");  
-			  
-			BufferedOutputStream bos = new BufferedOutputStream(response.getOutputStream());
-			//输出流，便于在servlet下载
-			ByteArrayOutputStream baos = new ByteArrayOutputStream();
-			template.write(baos);
-			baos.flush();
-			template.close();
 			
-	                //往输出流写入数据流
-			bos.write(baos.toByteArray());
-	
-			bos.close();  
-			baos.close();
+			//输出流，便于在servlet下载
+			OutputStream out = response.getOutputStream();
+			BufferedOutputStream bos = new BufferedOutputStream(out);
+			template.write(bos);
+			template.close();
+
+			out.flush();
+			out.close();
 			return;
 		}
 	
