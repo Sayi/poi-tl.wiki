@@ -1,3 +1,4 @@
+:warning: **这里是旧版1.2.0文档，最新文档参见[http://deepoove.com/poi-tl/](http://deepoove.com/poi-tl/)**
 
 ### Feature:
 
@@ -12,6 +13,10 @@
 * 暂时不支持文本框
 
 ### Change log
+v1.3.0 2018-06-26
+1. 新增语法{{+var}}
+2. 新增表格策略 `MiniTableRenderPolicy`
+3. BUGFIX
 
 v1.2.0 2017-10-12
 1. 新增api：`XWPFTemplate compile(InputStream inputStream)`
